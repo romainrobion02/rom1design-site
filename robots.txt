@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /_sources/
+
+Sitemap: https://rom1design.store/sitemap.xml
