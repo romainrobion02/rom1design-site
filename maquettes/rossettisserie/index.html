@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Maquette · La Rossettisserie — proposition Rom1design</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;0,9..144,900;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--red:#9e1b1b;--red2:#c2381f;--cream:#f6efe4;--ink:#1d1612;--muted:#6f6158;--line:#e2d6c4;--f:'Fraunces',Georgia,serif;--s:'Inter',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--s);color:var(--ink);background:var(--cream);line-height:1.6}
+img{display:block;max-width:100%}
+a{color:inherit}
+.proto{background:var(--ink);color:#f6efe4;font-size:13px;text-align:center;padding:9px 16px}
+.proto a{color:#ffb38a}
+header{position:sticky;top:0;z-index:10;background:rgba(246,239,228,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{max-width:1200px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:14px 24px;gap:20px}
+.brand{font-family:var(--f);font-weight:900;font-size:22px;letter-spacing:-.02em;text-decoration:none}
+.brand span{color:var(--red)}
+.nav ul{display:flex;gap:26px;list-style:none;font-size:14px;font-weight:500}
+.nav ul a{text-decoration:none}
+.nav ul a:hover{color:var(--red)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--red);color:#fff;text-decoration:none;font-weight:600;font-size:14px;padding:12px 20px;border-radius:999px;transition:background .2s}
+.btn:hover{background:var(--red2)}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.hero{max-width:1200px;margin:auto;display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center;padding:70px 24px 90px}
+.kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--red);font-weight:600}
+h1{font-family:var(--f);font-weight:900;font-size:clamp(44px,6.4vw,88px);line-height:.95;letter-spacing:-.035em;margin:18px 0 22px}
+h1 em{font-weight:400;color:var(--red)}
+.lead{font-size:18px;color:var(--muted);max-width:46ch}
+.ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.hero-img{position:relative}
+.hero-img img{border-radius:220px 220px 18px 18px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.stamp{position:absolute;left:-28px;bottom:36px;background:var(--red);color:#fff;border-radius:50%;width:132px;height:132px;display:grid;place-items:center;text-align:center;font-family:var(--f);font-size:15px;line-height:1.15;transform:rotate(-10deg);box-shadow:0 10px 30px rgba(0,0,0,.18)}
+.stamp b{display:block;font-size:30px}
+section{padding:90px 24px}
+.wrap{max-width:1200px;margin:auto}
+h2{font-family:var(--f);font-size:clamp(34px,4.4vw,58px);line-height:1;letter-spacing:-.03em;font-weight:700;margin-bottom:18px}
+h2 em{font-weight:400;font-style:italic;color:var(--red)}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.intro p{color:var(--muted);font-size:17px;margin-bottom:14px}
+.sides{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.sides span{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 14px;font-size:14px}
+.mosaic{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.mosaic img{border-radius:14px;aspect-ratio:1;object-fit:cover;width:100%}
+.mosaic img:first-child{grid-row:span 2;aspect-ratio:auto;height:100%}
+.carte{background:var(--ink);color:var(--cream)}
+.carte h2 em{color:#ff9f75}
+.carte .sub{color:#bfb1a3;margin-bottom:46px}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:48px}
+.cols h3{font-family:var(--f);font-size:24px;font-weight:400;font-style:italic;color:#ff9f75;border-bottom:1px solid #3b302a;padding-bottom:12px;margin-bottom:14px}
+.item{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px dashed #3b302a;font-size:15px}
+.item b{font-weight:500}
+.item span{white-space:nowrap;font-family:var(--f)}
+.note{margin-top:32px;color:#bfb1a3;font-size:14px}
+.groups{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:40px}
+.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:34px}
+.card h3{font-family:var(--f);font-size:28px;letter-spacing:-.02em}
+.card .price{font-family:var(--f);font-size:44px;color:var(--red);margin:10px 0 16px}
+.card .price small{font-size:15px;color:var(--muted);font-family:var(--s)}
+.card ul{list-style:none;color:var(--muted)}
+.card li{padding:7px 0;border-top:1px solid var(--line)}
+.card.dark{background:var(--red);color:#fff;border-color:var(--red)}
+.card.dark .price,.card.dark ul{color:#fff}
+.card.dark li{border-color:rgba(255,255,255,.25)}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:36px}
+.gallery img{aspect-ratio:1;object-fit:cover;width:100%;border-radius:12px}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.info{background:#fff;border:1px solid var(--line);border-radius:22px;padding:36px}
+.info dl{display:grid;grid-template-columns:120px 1fr;gap:14px 20px;margin:20px 0 28px}
+.info dt{font-size:12px;text-transform:uppercase;letter-spacing:.14em;color:var(--muted);padding-top:3px}
+.map{border-radius:22px;overflow:hidden;min-height:380px;border:1px solid var(--line)}
+.map iframe{width:100%;height:100%;min-height:380px;border:0}
+footer{background:var(--ink);color:#bfb1a3;padding:40px 24px;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.float{position:fixed;right:18px;bottom:18px;z-index:20;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+@media(max-width:860px){.nav ul{display:none}.nav>.btn{display:none}.hero,.intro,.visit{grid-template-columns:1fr}.cols{grid-template-columns:1fr}.groups{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}.stamp{left:10px;width:110px;height:110px}.hero{padding-top:40px}section{padding:64px 20px}}
+@media(min-width:861px){.float{display:none}}
+</style>
+</head>
+<body>
+<div class="proto">Maquette proposée par <a href="https://rom1design.store" target="_blank" rel="noopener">Rom1design</a> pour La Rossettisserie — aperçu non officiel, non publié.</div>
+<header><nav class="nav">
+  <a class="brand" href="#top">La Rossetti<span>sserie</span></a>
+  <ul><li><a href="#maison">La maison</a></li><li><a href="#carte">La carte</a></li><li><a href="#groupes">Groupes</a></li><li><a href="#galerie">Galerie</a></li><li><a href="#venir">Nous trouver</a></li></ul>
+  <a class="btn" href="tel:+33493761880">Réserver · 04 93 76 18 80</a>
+</nav></header>
+
+<main id="top">
+<div class="hero">
+  <div>
+    <p class="kicker">Rôtisserie familiale · Vieux-Nice</p>
+    <h1>Le goût du <em>rôti</em> maison, à deux pas de la place Rossetti.</h1>
+    <p class="lead">Agneau, veau, bœuf, porc et demi-poulet aux herbes, rôtis chaque jour avec des produits frais du marché. Un cadre chaleureux, pittoresque et convivial : ici, vous êtes chez vous.</p>
+    <div class="ctas"><a class="btn" href="tel:+33493761880">Réserver une table</a><a class="btn ghost" href="#carte">Voir la carte</a></div>
+  </div>
+  <div class="hero-img"><img src="01.jpg" alt="Grande poêlée maison de viandes rôties, palourdes et pommes de terre"><div class="stamp"><div><b>8</b>rue Mascoïnat</div></div></div>
+</div>
+
+<section id="maison"><div class="wrap intro">
+  <div class="mosaic"><img src="02.jpg" alt="Rôtis de porc farcis aux abricots et pruneaux"><img src="03.jpg" alt="Pommes de terre rôties au four"><img src="04.jpg" alt="Plat du jour"></div>
+  <div>
+    <p class="kicker">La maison</p>
+    <h2>Une cuisine <em>familiale</em>, préparée le jour même.</h2>
+    <p>Dans une rue animée du Vieux-Nice, La Rossettisserie sert une cuisine traditionnelle et généreuse : de belles viandes rôties et des plats du jour, avec des produits frais achetés et préparés chaque matin.</p>
+    <p>Chaque plat est accompagné, au choix, de :</p>
+    <div class="sides"><span>Pommes de terre rôties au four</span><span>Purée façon Grand-Mère</span><span>Ratatouille fraîche du marché</span><span>Salade tomates &amp; mesclun</span></div>
+  </div>
+</div></section>
+
+<section class="carte" id="carte"><div class="wrap">
+  <p class="kicker" style="color:#ff9f75">La carte</p>
+  <h2>À la broche, <em>et à la bonne franquette.</em></h2>
+  <p class="sub">Prix nets, service compris.</p>
+  <div class="cols">
+    <div><h3>Entrées</h3>
+      <div class="item"><b>Pissaladière maison, salade mesclun</b><span>9,50 €</span></div>
+      <div class="item"><b>Œuf poché, lentilles &amp; petite ratatouille</b><span>9,50 €</span></div>
+      <div class="item"><b>Perugine rôtie sur toast</b><span>9,50 €</span></div>
+      <div class="item"><b>Rillettes de sardines sur toast</b><span>9,50 €</span></div>
+      <div class="item"><b>Terrine de canard &amp; cornichons</b><span>9,50 €</span></div>
+    </div>
+    <div><h3>Plats maison</h3>
+      <div class="item"><b>½ Poulet aux herbes</b><span>23,50 €</span></div>
+      <div class="item"><b>Rôti de veau</b><span>23,50 €</span></div>
+      <div class="item"><b>Rôti de porc</b><span>23,50 €</span></div>
+      <div class="item"><b>Rôti de bœuf</b><span>23,50 €</span></div>
+      <div class="item"><b>Rôti d'agneau</b><span>23,50 €</span></div>
+      <div class="item"><b>Assiette mix-grill</b><span>27,50 €</span></div>
+      <div class="item"><b>Grande salade niçoise, Caesar ou tagliata</b><span>21,50 €</span></div>
+      <div class="item"><b>Assiette végétarienne</b><span>21,50 €</span></div>
+    </div>
+    <div><h3>Desserts</h3>
+      <div class="item"><b>Crème brûlée vanille, pistache ou caramel</b><span>9,50 €</span></div>
+      <div class="item"><b>Panna cotta, coulis de fruits rouges</b><span>9,50 €</span></div>
+      <div class="item"><b>Fromage blanc, fruits, amandes &amp; miel</b><span>9,50 €</span></div>
+      <div class="item"><b>Mousse au chocolat, amandes grillées</b><span>9,50 €</span></div>
+      <div class="item"><b>Tiramisu aux spéculos</b><span>9,50 €</span></div>
+      <div class="item"><b>Assiette de fromages</b><span>11,50 €</span></div>
+    </div>
+  </div>
+  <p class="note">Toutes nos viandes sont garnies de purée maison, pommes rôties, ratatouille ou salade tomates / mesclun.</p>
+</div></section>
+
+<section id="groupes"><div class="wrap">
+  <p class="kicker">Groupes · à partir de 10 personnes</p>
+  <h2>Anniversaires, repas d'affaires, <em>tablées entre amis.</em></h2>
+  <div class="groups">
+    <div class="card"><h3>Formule « Classique »</h3><p class="price">27,50 € <small>TTC / personne</small></p>
+      <ul><li>Salade tomates / mesclun aux herbes fraîches</li><li>Plateaux mixed-grill 4 viandes : perugine, agneau, veau, porc</li><li>Purée façon Grand-Mère, ratatouille fraîche, pommes rôties</li></ul></div>
+    <div class="card dark"><h3>Formule « Gargantua »</h3><p class="price">34,50 € <small style="color:#ffd9c9">TTC / personne</small></p>
+      <ul><li>Tout le menu Classique</li><li>1 verre de vin de Corbières</li><li>1 dessert au choix</li></ul></div>
+  </div>
+</div></section>
+
+<section id="galerie" style="padding-top:0"><div class="wrap">
+  <p class="kicker">Galerie</p>
+  <h2>En cuisine <em>et à table.</em></h2>
+  <div class="gallery"><img src="05.jpg" alt=""><img src="06.jpg" alt=""><img src="07.jpg" alt=""><img src="08.jpg" alt=""><img src="09.jpg" alt=""><img src="10.jpg" alt=""><img src="11.jpg" alt=""><img src="12.jpg" alt=""></div>
+</div></section>
+
+<section id="venir" style="padding-top:0"><div class="wrap visit">
+  <div class="info">
+    <p class="kicker">Nous trouver</p>
+    <h2>Au cœur du <em>Vieux-Nice.</em></h2>
+    <dl>
+      <dt>Adresse</dt><dd>8 rue Mascoïnat, 06300 Nice<br>près de la place Rossetti</dd>
+      <dt>Hiver</dt><dd>Tous les jours midi et soir, sauf le dimanche (jusqu'au 31/05)</dd>
+      <dt>Été</dt><dd>Tous les jours, du lundi au dimanche</dd>
+      <dt>Réservation</dt><dd><a href="tel:+33493761880">04 93 76 18 80</a></dd>
+    </dl>
+    <a class="btn" href="tel:+33493761880">Appeler pour réserver</a>
+  </div>
+  <div class="map"><iframe title="Plan d'accès" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=7.2735%2C43.6962%2C7.2795%2C43.6990&amp;layer=mapnik&amp;marker=43.6976%2C7.2765"></iframe></div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>© La Rossettisserie · 8 rue Mascoïnat, Nice</span><span>Maquette réalisée par <a href="https://rom1design.store">Rom1design</a></span></div></footer>
+<a class="btn float" href="tel:+33493761880">Réserver</a>
+</body>
+</html>
