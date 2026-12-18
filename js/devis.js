@@ -50,10 +50,10 @@
     submit.disabled = true;
     status.textContent = "Envoi en cours…";
     try {
-      const res = await fetch("/", {
+      const res = await fetch(form.action, {
         method: "POST",
-        headers: { "Content-Type": "application/x-www-form-urlencoded" },
-        body: new URLSearchParams(new FormData(form)).toString(),
+        headers: { Accept: "application/json" },
+        body: new FormData(form),
       });
       if (!res.ok) throw new Error(res.status);
       form.hidden = true;
