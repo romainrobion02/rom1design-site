@@ -1592,3 +1592,8 @@ p.hero__title .serif, .contact__title .serif { font-family: "Times New Roman", T
 .client__more:hover { color: var(--magenta); }
 body.page .header { position: fixed; }
 @media (max-width: 899px) { body.page .header__cta { display: inline-flex; font-size: 13px; padding: 10px 14px; } }
+
+/* Laisser un avis */
+.avis__card { margin-top: 0; }
+.avis__text { color: var(--muted); font-size: clamp(15px, 1.15vw, 17px); max-width: 56ch; }
+.btn[hidden] { display: none; }
