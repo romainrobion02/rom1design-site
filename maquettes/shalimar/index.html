@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>Maquette · Shalimar — proposition Rom1design</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--bg:#fbf5ec;--ink:#2a1410;--muted:#7a5d52;--line:#ead9c4;--accent:#b3261e;--accent-light:#f0b44c;--on-accent:#fff;--alt:#2a1410;--alt-ink:#f7ead8;--alt-muted:#cdb39e;--alt-line:#4a2c24;--card:#fff;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Jost',system-ui,sans-serif;--hw:600;--radius:4px;--radius2:6px;--pic-radius:4px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--bg);line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}a{color:inherit}
+.proto{background:#111;color:#eee;font:13px/1.4 system-ui,sans-serif;text-align:center;padding:9px 16px}.proto a{color:#ffb38a}
+header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{max-width:1240px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 24px}
+.brand{font-family:var(--serif);font-size:23px;text-decoration:none;letter-spacing:-.01em;line-height:1}
+.brand small{display:block;font-family:var(--sans);font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+.nav ul{display:flex;gap:26px;list-style:none;font-size:14px}.nav ul a{text-decoration:none}.nav ul a:hover{color:var(--accent)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:var(--on-accent);text-decoration:none;font-weight:600;font-size:14px;padding:13px 22px;border-radius:var(--radius);border:1.5px solid var(--accent);transition:transform .2s,opacity .2s}
+.btn:hover{transform:translateY(-2px)}.btn.ghost{background:transparent;color:inherit;border-color:currentColor}
+.kicker{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:600}
+h1,h2,h3{font-family:var(--serif);font-weight:var(--hw);letter-spacing:-.02em;line-height:1.02}
+h1{font-size:clamp(44px,6.6vw,96px)}h2{font-size:clamp(34px,4.4vw,60px);margin:14px 0 20px}h3{font-size:24px}
+h1 em,h2 em{font-style:italic;color:var(--accent)}
+section{padding:96px 24px}.wrap{max-width:1240px;margin:auto}
+.lead{font-size:clamp(17px,1.4vw,20px);color:var(--muted);max-width:52ch}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+/* hero variants */
+.hero-full{position:relative;min-height:calc(100vh - 110px);display:grid;align-items:end;color:#fff;padding:0}
+.hero-full>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-full::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.25) 35%,rgba(0,0,0,.78))}
+.hero-full .wrap{position:relative;z-index:2;padding:0 24px 80px;width:100%}.hero-full .kicker{color:#fff;opacity:.85}.hero-full .lead{color:rgba(255,255,255,.86)}
+.hero-full h1 em{color:var(--accent-light)}.hero-full .btn.ghost{color:#fff}
+.hero-split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;max-width:1240px;margin:auto;padding:70px 24px 96px}
+.hero-split .pic img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--pic-radius)}
+.hero-split h1{margin:18px 0 22px}
+.hero-center{text-align:center;padding:90px 24px 0}.hero-center h1{max-width:15ch;margin:18px auto 22px}.hero-center .lead{margin:auto}.hero-center .ctas{justify-content:center}
+.hero-center .band{margin-top:64px;height:min(62vh,620px);overflow:hidden}.hero-center .band img{width:100%;height:100%;object-fit:cover}
+/* blocks */
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.intro p{color:var(--muted);margin-bottom:14px;font-size:17px}
+.intro .pics{display:grid;grid-template-columns:1fr 1fr;gap:12px}.intro .pics img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:var(--pic-radius)}
+.intro .pics img:nth-child(2){margin-top:48px}
+.feats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius2);overflow:hidden;margin-top:56px}
+.feat{background:var(--bg);padding:28px}.feat b{display:block;font-family:var(--serif);font-size:30px;color:var(--accent);line-height:1.1;margin-bottom:6px}.feat span{font-size:14px;color:var(--muted)}
+.alt{background:var(--alt);color:var(--alt-ink)}.alt .lead,.alt .muted{color:var(--alt-muted)}.alt .kicker{color:var(--accent-light)}.alt h2 em{color:var(--accent-light)}
+.menu{display:grid;grid-template-columns:repeat(var(--mcols,3),1fr);gap:44px;margin-top:40px}
+.menu h3{font-style:italic;color:var(--accent-light);border-bottom:1px solid var(--alt-line);padding-bottom:12px;margin-bottom:10px;font-size:22px}
+.it{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px dashed var(--alt-line);font-size:15px}
+.it div small{display:block;color:var(--alt-muted);font-size:13px}.it span{white-space:nowrap;font-family:var(--serif)}
+.rooms{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:40px}
+.room{border:1px solid var(--line);border-radius:var(--radius2);padding:28px;background:var(--card)}
+.alt .room{border-color:var(--alt-line);background:transparent}
+.room .price{font-family:var(--serif);font-size:40px;color:var(--accent);margin:8px 0 12px;line-height:1}.alt .room .price{color:var(--accent-light)}
+.room .price small{font-family:var(--sans);font-size:13px;color:var(--muted)}.room ul{list-style:none;font-size:14px;color:var(--muted)}.alt .room ul{color:var(--alt-muted)}
+.room li{padding:6px 0;border-top:1px solid var(--line)}.alt .room li{border-color:var(--alt-line)}
+.note{margin-top:26px;font-size:14px;color:var(--muted)}.alt .note{color:var(--alt-muted)}
+.timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px;margin-top:40px}
+.timeline div{border-top:2px solid var(--accent);padding-top:16px}.timeline b{font-family:var(--serif);font-size:34px;display:block;color:var(--accent)}.timeline p{color:var(--muted);font-size:15px}
+.quote{font-family:var(--serif);font-size:clamp(26px,3vw,40px);line-height:1.25;max-width:30ch;font-style:italic}
+.gallery{columns:3 260px;column-gap:12px;margin-top:40px}.gallery img{width:100%;margin-bottom:12px;border-radius:var(--pic-radius);break-inside:avoid}
+.visit{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:stretch}
+.info{background:var(--card);border:1px solid var(--line);border-radius:var(--radius2);padding:38px}
+.info dl{display:grid;grid-template-columns:130px 1fr;gap:14px 18px;margin:22px 0 30px;font-size:15px}
+.info dt{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);padding-top:4px}
+.map{border-radius:var(--radius2);overflow:hidden;border:1px solid var(--line);min-height:400px}.map iframe{width:100%;height:100%;min-height:400px;border:0}
+footer{background:var(--alt);color:var(--alt-muted);font-size:14px;padding:36px 24px}footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.float{position:fixed;right:16px;bottom:16px;z-index:40;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+@media(max-width:900px){.nav ul{display:none}.nav>.btn{display:none}.hero-split,.intro,.visit{grid-template-columns:1fr}.menu{grid-template-columns:1fr}.feats{grid-template-columns:1fr 1fr}section{padding:68px 20px}.hero-full .wrap{padding-bottom:56px}.info dl{grid-template-columns:1fr;gap:4px}.info dd{margin-bottom:10px}}
+@media(min-width:901px){.float{display:none}}
+</style>
+</head>
+<body>
+<div class="proto">Maquette proposée par <a href="https://rom1design.store" target="_blank" rel="noopener">Rom1design</a> pour Shalimar — aperçu non officiel, non publié.</div>
+<header><nav class="nav"><a class="brand" href="#top">Shalimar<small>Restaurant indien · Nice</small></a><ul><li><a href="#maison">La maison</a></li><li><a href="#carte">La carte</a></li><li><a href="#galerie">Galerie</a></li><li><a href="#venir">Infos &amp; accès</a></li></ul><a class="btn" href="tel:+33493139578">Réserver une table</a></nav></header>
+<main id="top"><section class="hero-full"><img src="05.jpg" alt="La salle du Shalimar, boiseries sculptées et lumières chaudes"><div class="wrap"><p class="kicker">Tandoori & curry · derrière Nice Étoile</p><h1>Les saveurs de l’Inde, <em>au cœur de Nice.</em></h1><p class="lead">Spécialités tandoori et curry servies dans un décor somptueux, aux couleurs chaleureuses de l’Inde. Ouvert 7 jours sur 7, midi et soir.</p>
+<div class="ctas"><a class="btn" href="tel:+33493139578">Réserver une table</a><a class="btn ghost" href="#carte">Voir la carte</a></div></div></section><section id="maison" class=""><div class="wrap"><div class="intro"><div class="pics"><img src="06.jpg" alt=""><img src="04.jpg" alt=""></div><div><p class="kicker">Bienvenue</p><h2>Un voyage <em>en Inde</em>, à deux pas de Jean-Médecin.</h2><p>Situé derrière le centre Nice Étoile, à côté de l’avenue Jean-Médecin, le Shalimar vous accueille dans un décor aux couleurs traditionnelles de l’Inde.</p><p>Nans cuits minute, biryanis mijotés au riz basmati et à 25 épices, grillades au tandoor : toute l’équipe sera ravie de vous faire découvrir ses spécialités.</p></div></div><div class="feats"><div class="feat"><b>7j/7</b><span>Ouvert tous les jours</span></div><div class="feat"><b>12h–14h</b><span>Service du midi</span></div><div class="feat"><b>19h–22h30</b><span>Service du soir</span></div><div class="feat"><b>Tandoor</b><span>Grillades traditionnelles</span></div></div></div></section><section id="carte" class="alt"><div class="wrap"><p class="kicker">La carte</p><h2>Du tandoor <em>à la table.</em></h2><div class="menu" style="--mcols:3"><div><h3>Entrées &amp; tandoori</h3><div class="it"><div>Samosa<small>Beignets triangulaires fourrés aux légumes</small></div><span>7,90 €</span></div><div class="it"><div>Pakora allou<small>Beignets de pommes de terre à la farine de pois chiches</small></div><span>7,90 €</span></div><div class="it"><div>Poulet tandoori<small>Cuisse de poulet macérée, grillée au tandoor</small></div><span>8,90 €</span></div><div class="it"><div>Poulet tikka<small>Blancs de poulet macérés et grillés</small></div><span>10,90 €</span></div><div class="it"><div>Dadie plate<small>Poulet tikka, sheek kabab, machli tikka, beignets</small></div><span>13,90 €</span></div></div><div><h3>Biryanis</h3><div class="it"><div>Sabzie biryani<small>Légumes, riz basmati et 25 épices</small></div><span>18,90 €</span></div><div class="it"><div>Chicken biryani<small>Blancs de poulet mijotés</small></div><span>19,90 €</span></div><div class="it"><div>Machli biryani<small>Poisson mijoté</small></div><span>19,90 €</span></div><div class="it"><div>Bœuf biryani</div><span>20,90 €</span></div><div class="it"><div>Gosht biryani<small>Agneau mijoté</small></div><span>24,90 €</span></div></div><div><h3>Nans</h3><div class="it"><div>Nan<small>Pain à la farine de blé</small></div><span>2,00 €</span></div><div class="it"><div>Nan à l’ail</div><span>4,00 €</span></div><div class="it"><div>Peshawri nan<small>Farci aux raisins secs</small></div><span>4,00 €</span></div><div class="it"><div>Cheese nan<small>Au fromage</small></div><span>5,00 €</span></div><div class="it"><div>Keema nan<small>Farci à l’agneau haché épicé</small></div><span>5,00 €</span></div></div></div><p class="note">Extrait de la carte. Salades, currys de poulet, d’agneau, de bœuf, plats de la mer, végétarien et desserts sur la carte complète.</p></div></section><section id="galerie" class="" style="padding-top:96px"><div class="wrap"><p class="kicker">Galerie</p><h2>Le décor <em>et l’assiette.</em></h2><div class="gallery"><img src="07.jpg" alt="" loading="lazy"><img src="17.jpg" alt="" loading="lazy"><img src="08.jpg" alt="" loading="lazy"><img src="19.jpg" alt="" loading="lazy"><img src="09.jpg" alt="" loading="lazy"><img src="21.jpg" alt="" loading="lazy"><img src="10.jpg" alt="" loading="lazy"><img src="23.jpg" alt="" loading="lazy"><img src="25.jpg" alt="" loading="lazy"></div></div></section><section id="venir"><div class="wrap visit"><div class="info"><p class="kicker">Infos & accès</p><h2>Nous <em>trouver</em></h2><dl><dt>Adresse</dt><dd>11 rue Biscarra, 06000 Nice<br>derrière Nice Étoile</dd><dt>Horaires</dt><dd>7j/7 · 12h–14h et 19h–22h30</dd><dt>Réservation</dt><dd><a href="tel:+33493139578">04 93 13 95 78</a></dd></dl><a class="btn" href="tel:+33493139578">Réserver une table</a></div>
+<div class="map"><iframe title="Plan d'accès" loading="lazy" src="https://maps.google.com/maps?q=11%20rue%20Biscarra%2C%2006000%20Nice&amp;z=15&amp;output=embed"></iframe></div></div></section></main>
+<footer><div class="wrap"><span>© Shalimar · 11 rue Biscarra, 06000 Nice</span><span>Maquette réalisée par <a href="https://rom1design.store">Rom1design</a></span></div></footer>
+<a class="btn float" href="tel:+33493139578">Réserver une table</a>
+</body></html>
