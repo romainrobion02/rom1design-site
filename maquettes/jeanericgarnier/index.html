@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>Maquette · Atelier Jean-Eric Garnier — proposition Rom1design</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italiana&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--bg:#f7f5f2;--ink:#161616;--muted:#6b6660;--line:#e3ded7;--accent:#a8834a;--accent-light:#e3c48e;--on-accent:#fff;--alt:#141414;--alt-ink:#f2ede6;--alt-muted:#a9a29a;--alt-line:#2e2c29;--card:#fff;--serif:'Italiana',Georgia,serif;--sans:'Montserrat',system-ui,sans-serif;--hw:400;--radius:2px;--radius2:4px;--pic-radius:2px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--bg);line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}a{color:inherit}
+.proto{background:#111;color:#eee;font:13px/1.4 system-ui,sans-serif;text-align:center;padding:9px 16px}.proto a{color:#ffb38a}
+header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{max-width:1240px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 24px}
+.brand{font-family:var(--serif);font-size:23px;text-decoration:none;letter-spacing:-.01em;line-height:1}
+.brand small{display:block;font-family:var(--sans);font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+.nav ul{display:flex;gap:26px;list-style:none;font-size:14px}.nav ul a{text-decoration:none}.nav ul a:hover{color:var(--accent)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:var(--on-accent);text-decoration:none;font-weight:600;font-size:14px;padding:13px 22px;border-radius:var(--radius);border:1.5px solid var(--accent);transition:transform .2s,opacity .2s}
+.btn:hover{transform:translateY(-2px)}.btn.ghost{background:transparent;color:inherit;border-color:currentColor}
+.kicker{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:600}
+h1,h2,h3{font-family:var(--serif);font-weight:var(--hw);letter-spacing:-.02em;line-height:1.02}
+h1{font-size:clamp(44px,6.6vw,96px)}h2{font-size:clamp(34px,4.4vw,60px);margin:14px 0 20px}h3{font-size:24px}
+h1 em,h2 em{font-style:italic;color:var(--accent)}
+section{padding:96px 24px}.wrap{max-width:1240px;margin:auto}
+.lead{font-size:clamp(17px,1.4vw,20px);color:var(--muted);max-width:52ch}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+/* hero variants */
+.hero-full{position:relative;min-height:calc(100vh - 110px);display:grid;align-items:end;color:#fff;padding:0}
+.hero-full>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-full::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.5),rgba(0,0,0,.42) 40%,rgba(0,0,0,.82))}
+.hero-full .wrap{position:relative;z-index:2;padding:0 24px 80px;width:100%}.hero-full .kicker{color:#fff;opacity:.85}.hero-full .lead{color:rgba(255,255,255,.92);text-shadow:0 1px 12px rgba(0,0,0,.5)}.hero-full h1{text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.hero-full h1 em{color:var(--accent-light)}.hero-full .btn.ghost{color:#fff}
+.hero-split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;max-width:1240px;margin:auto;padding:70px 24px 96px}
+.hero-split .pic img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--pic-radius)}
+.hero-split h1{margin:18px 0 22px}
+.hero-center{text-align:center;padding:90px 24px 0}.hero-center h1{max-width:15ch;margin:18px auto 22px}.hero-center .lead{margin:auto}.hero-center .ctas{justify-content:center}
+.hero-center .band{margin-top:64px;height:min(62vh,620px);overflow:hidden}.hero-center .band img{width:100%;height:100%;object-fit:cover}
+.hero-mosaic .mos{display:grid;grid-template-columns:1fr 1fr;gap:12px}.hero-mosaic .mos img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:var(--pic-radius)}
+.hero-mosaic .mos img:nth-child(2){transform:translateY(36px)}.hero-mosaic .mos img:nth-child(4){transform:translateY(36px)}
+/* blocks */
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.intro p{color:var(--muted);margin-bottom:14px;font-size:17px}
+.intro .pics{display:grid;grid-template-columns:1fr 1fr;gap:12px}.intro .pics img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:var(--pic-radius)}
+.intro .pics img:nth-child(2){margin-top:48px}
+.feats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius2);overflow:hidden;margin-top:56px}
+.feat{background:var(--bg);padding:28px}.feat b{display:block;font-family:var(--serif);font-size:30px;color:var(--accent);line-height:1.1;margin-bottom:6px}.feat span{font-size:14px;color:var(--muted)}
+.alt{background:var(--alt);color:var(--alt-ink)}.alt .lead,.alt .muted{color:var(--alt-muted)}.alt .kicker{color:var(--accent-light)}.alt h2 em{color:var(--accent-light)}
+.menu{display:grid;grid-template-columns:repeat(var(--mcols,3),1fr);gap:44px;margin-top:40px}
+.menu h3{font-style:italic;color:var(--accent-light);border-bottom:1px solid var(--alt-line);padding-bottom:12px;margin-bottom:10px;font-size:22px}
+.it{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px dashed var(--alt-line);font-size:15px}
+.it div small{display:block;color:var(--alt-muted);font-size:13px}.it span{white-space:nowrap;font-family:var(--serif)}
+.rooms{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:40px}
+.room{border:1px solid var(--line);border-radius:var(--radius2);padding:28px;background:var(--card)}
+.alt .room{border-color:var(--alt-line);background:transparent}
+.room .price{font-family:var(--serif);font-size:40px;color:var(--accent);margin:8px 0 12px;line-height:1}.alt .room .price{color:var(--accent-light)}
+.room .price small{font-family:var(--sans);font-size:13px;color:var(--muted)}.room ul{list-style:none;font-size:14px;color:var(--muted)}.alt .room ul{color:var(--alt-muted)}
+.room li{padding:6px 0;border-top:1px solid var(--line)}.alt .room li{border-color:var(--alt-line)}
+.note{margin-top:26px;font-size:14px;color:var(--muted)}.alt .note{color:var(--alt-muted)}
+.timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px;margin-top:40px}
+.timeline div{border-top:2px solid var(--accent);padding-top:16px}.timeline b{font-family:var(--serif);font-size:34px;display:block;color:var(--accent)}.timeline p{color:var(--muted);font-size:15px}
+.quote{font-family:var(--serif);font-size:clamp(26px,3vw,40px);line-height:1.25;max-width:30ch;font-style:italic}
+.gallery{columns:3 260px;column-gap:12px;margin-top:40px}.gallery img{width:100%;margin-bottom:12px;border-radius:var(--pic-radius);break-inside:avoid}
+.visit{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:stretch}
+.info{background:var(--card);border:1px solid var(--line);border-radius:var(--radius2);padding:38px}
+.info dl{display:grid;grid-template-columns:130px 1fr;gap:14px 18px;margin:22px 0 30px;font-size:15px}
+.info dt{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);padding-top:4px}
+.map{border-radius:var(--radius2);overflow:hidden;border:1px solid var(--line);min-height:400px}.map iframe{width:100%;height:100%;min-height:400px;border:0}
+footer{background:var(--alt);color:var(--alt-muted);font-size:14px;padding:36px 24px}footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.float{position:fixed;right:16px;bottom:16px;z-index:40;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+@media(max-width:900px){.nav ul{display:none}.nav>.btn{display:none}.hero-split,.intro,.visit{grid-template-columns:1fr}.menu{grid-template-columns:1fr}.feats{grid-template-columns:1fr 1fr}section{padding:68px 20px}.hero-full .wrap{padding-bottom:56px}.info dl{grid-template-columns:1fr;gap:4px}.info dd{margin-bottom:10px}}
+@media(min-width:901px){.float{display:none}}
+</style>
+</head>
+<body>
+<div class="proto">Maquette proposée par <a href="https://rom1design.store" target="_blank" rel="noopener">Rom1design</a> pour Atelier Jean-Eric Garnier — aperçu non officiel, non publié.</div>
+<header><nav class="nav"><a class="brand" href="#top">Jean-Eric Garnier<small>Peintre · Èze village</small></a><ul><li><a href="#artiste">L’artiste</a></li><li><a href="#oeuvres">Œuvres</a></li><li><a href="#parcours">Parcours</a></li><li><a href="#venir">L’atelier</a></li></ul><a class="btn" href="tel:+33660266024">Visiter l’atelier</a></nav></header>
+<main id="top"><div class="hero-split hero-mosaic"><div><p class="kicker">Atelier-galerie · Èze village</p><h1>Passions, rêveries <em>et fureurs.</em></h1><p class="lead">Peintre, dessinateur et graveur, Jean-Eric Garnier vit et travaille à Èze. Ses œuvres sont présentes dans des collections en Europe, aux États-Unis, au Japon, en Corée, au Brésil, au Chili et en Australie.</p>
+<div class="ctas"><a class="btn" href="tel:+33660266024">Visiter l’atelier</a><a class="btn ghost" href="#oeuvres">Voir les œuvres</a></div></div><div class="mos"><img src="13.jpg" alt=""><img src="14.jpg" alt=""><img src="21.jpg" alt=""><img src="05.jpg" alt=""></div></div><section id="artiste" class=""><div class="wrap"><div class="intro"><div class="pics"><img src="01.jpg" alt=""><img src="20.jpg" alt=""></div><div><p class="kicker">L’artiste</p><h2>Un romantique <em>dans la veine de Baudelaire.</em></h2><p>Né en 1959 à Paris, Jean-Eric Garnier étudie à l’école Rudolf Steiner, dont l’éducation fondée sur l’expression artistique imprègne toute son œuvre : peinture, dessin, modelage et gravure.</p><p>Sa couleur et son dessin montrent une affinité avec les traditions classiques ; ses thèmes tendent vers le fantastique et le surréel.</p></div></div></div></section><section id="oeuvres" class="alt" style="padding-top:96px"><div class="wrap"><p class="kicker">Œuvres</p><h2>Peintures <em>et techniques mixtes.</em></h2><div class="gallery"><img src="04.jpg" alt="" loading="lazy"><img src="06.jpg" alt="" loading="lazy"><img src="08.jpg" alt="" loading="lazy"><img src="10.jpg" alt="" loading="lazy"><img src="12.jpg" alt="" loading="lazy"><img src="15.jpg" alt="" loading="lazy"><img src="16.jpg" alt="" loading="lazy"><img src="17.jpg" alt="" loading="lazy"><img src="19.jpg" alt="" loading="lazy"><img src="22.jpg" alt="" loading="lazy"><img src="25.jpg" alt="" loading="lazy"><img src="30.jpg" alt="" loading="lazy"></div></div></section><section id="parcours" class=""><div class="wrap"><p class="kicker">Parcours</p><h2>Repères</h2><p class="quote">« Garnier est un romantique dans la veine de Baudelaire : il convoque passions, rêveries, fureurs. » — Yann Le Strat de Savine</p><div class="timeline"><div><b>1959</b><p>Naissance à Paris.</p></div><div><b>Collections</b><p>Europe, États-Unis, Japon, Corée, Brésil, Chili, Australie, Musée du Château de Nogent.</p></div><div><b>Prix</b><p>Lauréat du Prix Asclépios.</p></div><div><b>Presse</b><p>L’Express, le New York Times, « Secrets de peintres » (Fleurus), FR3, télévisions japonaise et coréenne.</p></div></div></div></section><section id="venir"><div class="wrap visit"><div class="info"><p class="kicker">L’atelier</p><h2>Visiter <em>l’atelier-galerie</em></h2><dl><dt>Adresse</dt><dd>7 rue du Barri<br>06360 Èze village</dd><dt>Téléphone</dt><dd><a href="tel:+33660266024">06 60 26 60 24</a></dd><dt>E-mail</dt><dd><a href="mailto:j.e.garnier@live.fr">j.e.garnier@live.fr</a></dd></dl><a class="btn" href="tel:+33660266024">Visiter l’atelier</a></div>
+<div class="map"><iframe title="Plan d'accès" loading="lazy" src="https://maps.google.com/maps?q=7%20rue%20du%20Barri%2C%2006360%20%C3%88ze&amp;z=15&amp;output=embed"></iframe></div></div></section></main>
+<footer><div class="wrap"><span>© Atelier Jean-Eric Garnier · 7 rue du Barri, 06360 Èze</span><span>Maquette réalisée par <a href="https://rom1design.store">Rom1design</a></span></div></footer>
+<a class="btn float" href="tel:+33660266024">Visiter l’atelier</a>
+</body></html>
