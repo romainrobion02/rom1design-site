@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>Maquette · Le Mas des Luques — proposition Rom1design</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>:root{--bg:#f8f6fb;--ink:#231a33;--muted:#6e6380;--line:#e4ddee;--accent:#6d4aa8;--accent-light:#c9b3f0;--on-accent:#fff;--alt:#231a33;--alt-ink:#f1ecf8;--alt-muted:#b2a6c5;--alt-line:#3d3152;--card:#fff;--serif:'Fraunces',Georgia,serif;--sans:'Inter',system-ui,sans-serif;--hw:400;--radius:10px;--radius2:14px;--pic-radius:10px}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--ink);background:var(--bg);line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}a{color:inherit}
+.proto{background:#111;color:#eee;font:13px/1.4 system-ui,sans-serif;text-align:center;padding:9px 16px}.proto a{color:#ffb38a}
+header{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{max-width:1240px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 24px}
+.brand{font-family:var(--serif);font-size:23px;text-decoration:none;letter-spacing:-.01em;line-height:1}
+.brand small{display:block;font-family:var(--sans);font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+.nav ul{display:flex;gap:26px;list-style:none;font-size:14px}.nav ul a{text-decoration:none}.nav ul a:hover{color:var(--accent)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:var(--on-accent);text-decoration:none;font-weight:600;font-size:14px;padding:13px 22px;border-radius:var(--radius);border:1.5px solid var(--accent);transition:transform .2s,opacity .2s}
+.btn:hover{transform:translateY(-2px)}.btn.ghost{background:transparent;color:inherit;border-color:currentColor}
+.kicker{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:600}
+h1,h2,h3{font-family:var(--serif);font-weight:var(--hw);letter-spacing:-.02em;line-height:1.02}
+h1{font-size:clamp(44px,6.6vw,96px)}h2{font-size:clamp(34px,4.4vw,60px);margin:14px 0 20px}h3{font-size:24px}
+h1 em,h2 em{font-style:italic;color:var(--accent)}
+section{padding:96px 24px}.wrap{max-width:1240px;margin:auto}
+.lead{font-size:clamp(17px,1.4vw,20px);color:var(--muted);max-width:52ch}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+/* hero variants */
+.hero-full{position:relative;min-height:calc(100vh - 110px);display:grid;align-items:end;color:#fff;padding:0}
+.hero-full>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero-full::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.5),rgba(0,0,0,.42) 40%,rgba(0,0,0,.82))}
+.hero-full .wrap{position:relative;z-index:2;padding:0 24px 80px;width:100%}.hero-full .kicker{color:#fff;opacity:.85}.hero-full .lead{color:rgba(255,255,255,.92);text-shadow:0 1px 12px rgba(0,0,0,.5)}.hero-full h1{text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.hero-full h1 em{color:var(--accent-light)}.hero-full .btn.ghost{color:#fff}
+.hero-split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;max-width:1240px;margin:auto;padding:70px 24px 96px}
+.hero-split .pic img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--pic-radius)}
+.hero-split h1{margin:18px 0 22px}
+.hero-center{text-align:center;padding:90px 24px 0}.hero-center h1{max-width:15ch;margin:18px auto 22px}.hero-center .lead{margin:auto}.hero-center .ctas{justify-content:center}
+.hero-center .band{margin-top:64px;height:min(62vh,620px);overflow:hidden}.hero-center .band img{width:100%;height:100%;object-fit:cover}
+.hero-mosaic .mos{display:grid;grid-template-columns:1fr 1fr;gap:12px}.hero-mosaic .mos img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:var(--pic-radius)}
+.hero-mosaic .mos img:nth-child(2){transform:translateY(36px)}.hero-mosaic .mos img:nth-child(4){transform:translateY(36px)}
+/* blocks */
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.intro p{color:var(--muted);margin-bottom:14px;font-size:17px}
+.intro .pics{display:grid;grid-template-columns:1fr 1fr;gap:12px}.intro .pics img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:var(--pic-radius)}
+.intro .pics img:nth-child(2){margin-top:48px}
+.feats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius2);overflow:hidden;margin-top:56px}
+.feat{background:var(--bg);padding:28px}.feat b{display:block;font-family:var(--serif);font-size:30px;color:var(--accent);line-height:1.1;margin-bottom:6px}.feat span{font-size:14px;color:var(--muted)}
+.alt{background:var(--alt);color:var(--alt-ink)}.alt .lead,.alt .muted{color:var(--alt-muted)}.alt .kicker{color:var(--accent-light)}.alt h2 em{color:var(--accent-light)}
+.menu{display:grid;grid-template-columns:repeat(var(--mcols,3),1fr);gap:44px;margin-top:40px}
+.menu h3{font-style:italic;color:var(--accent-light);border-bottom:1px solid var(--alt-line);padding-bottom:12px;margin-bottom:10px;font-size:22px}
+.it{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px dashed var(--alt-line);font-size:15px}
+.it div small{display:block;color:var(--alt-muted);font-size:13px}.it span{white-space:nowrap;font-family:var(--serif)}
+.rooms{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px;margin-top:40px}
+.room{border:1px solid var(--line);border-radius:var(--radius2);padding:28px;background:var(--card)}
+.alt .room{border-color:var(--alt-line);background:transparent}
+.room .price{font-family:var(--serif);font-size:40px;color:var(--accent);margin:8px 0 12px;line-height:1}.alt .room .price{color:var(--accent-light)}
+.room .price small{font-family:var(--sans);font-size:13px;color:var(--muted)}.room ul{list-style:none;font-size:14px;color:var(--muted)}.alt .room ul{color:var(--alt-muted)}
+.room li{padding:6px 0;border-top:1px solid var(--line)}.alt .room li{border-color:var(--alt-line)}
+.note{margin-top:26px;font-size:14px;color:var(--muted)}.alt .note{color:var(--alt-muted)}
+.timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px;margin-top:40px}
+.timeline div{border-top:2px solid var(--accent);padding-top:16px}.timeline b{font-family:var(--serif);font-size:34px;display:block;color:var(--accent)}.timeline p{color:var(--muted);font-size:15px}
+.quote{font-family:var(--serif);font-size:clamp(26px,3vw,40px);line-height:1.25;max-width:30ch;font-style:italic}
+.gallery{columns:3 260px;column-gap:12px;margin-top:40px}.gallery img{width:100%;margin-bottom:12px;border-radius:var(--pic-radius);break-inside:avoid}
+.visit{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:stretch}
+.info{background:var(--card);border:1px solid var(--line);border-radius:var(--radius2);padding:38px}
+.info dl{display:grid;grid-template-columns:130px 1fr;gap:14px 18px;margin:22px 0 30px;font-size:15px}
+.info dt{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);padding-top:4px}
+.map{border-radius:var(--radius2);overflow:hidden;border:1px solid var(--line);min-height:400px}.map iframe{width:100%;height:100%;min-height:400px;border:0}
+footer{background:var(--alt);color:var(--alt-muted);font-size:14px;padding:36px 24px}footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.float{position:fixed;right:16px;bottom:16px;z-index:40;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+@media(max-width:900px){.nav ul{display:none}.nav>.btn{display:none}.hero-split,.intro,.visit{grid-template-columns:1fr}.menu{grid-template-columns:1fr}.feats{grid-template-columns:1fr 1fr}section{padding:68px 20px}.hero-full .wrap{padding-bottom:56px}.info dl{grid-template-columns:1fr;gap:4px}.info dd{margin-bottom:10px}}
+@media(min-width:901px){.float{display:none}}
+</style>
+</head>
+<body>
+<div class="proto">Maquette proposée par <a href="https://rom1design.store" target="_blank" rel="noopener">Rom1design</a> pour Le Mas des Luques — aperçu non officiel, non publié.</div>
+<header><nav class="nav"><a class="brand" href="#top">Mas des Luques<small>Chambres d’hôtes · Fayence</small></a><ul><li><a href="#mas">Le mas</a></li><li><a href="#tarifs">Tarifs</a></li><li><a href="#alentours">Alentours</a></li><li><a href="#venir">Contact</a></li></ul><a class="btn" href="tel:+33494472314">Réserver</a></nav></header>
+<main id="top"><div class="hero-split"><div><p class="kicker">Chambres d’hôtes · au pied de Fayence</p><h1>Le calme absolu, <em>en lisière de forêt.</em></h1><p class="lead">Françoise et Didier vous accueillent dans leur maison au pied de Fayence, petit village perché aux ruelles pittoresques. Piscine, VTT et copieux petits déjeuners.</p>
+<div class="ctas"><a class="btn" href="tel:+33494472314">Réserver</a><a class="btn ghost" href="#tarifs">Voir les tarifs</a></div></div><div class="pic"><img src="03.jpg" alt="La piscine du Mas des Luques"></div></div><section id="mas" class=""><div class="wrap"><div class="intro"><div class="pics"><img src="11.jpg" alt=""><img src="14.jpg" alt=""></div><div><p class="kicker">Le mas</p><h2>Farniente <em>au bord de la piscine.</em></h2><p>Le mas est en lisière de forêt, dans un calme absolu où tout incite à la quiétude et au repos.</p><p>Profitez de la piscine, d’une balade en VTT (location sur place) ou d’une randonnée sur les nombreux circuits alentour. Après une nuit étoilée, un copieux petit déjeuner vous attend.</p></div></div></div></section><section id="tarifs" class="alt"><div class="wrap"><p class="kicker">Tarifs</p><h2>Chambre <em>et petit déjeuner.</em></h2><p class="lead">Pour 2 personnes, petit déjeuner inclus.</p><div class="rooms"><div class="room"><h3>Juillet – août</h3><p class="price">69 € <small>/ nuit</small></p><ul><li>Personne supplémentaire : 18 €</li></ul></div><div class="room"><h3>Mai, juin, septembre</h3><p class="price">64 € <small>/ nuit</small></p><ul><li>Personne supplémentaire : 16 €</li></ul></div><div class="room"><h3>Basse saison</h3><p class="price">59 € <small>/ nuit</small></p><ul><li>Personne supplémentaire : 14 €</li></ul></div></div><p class="note">Arrivée de 17h à 20h, départ avant 11h. Maison non-fumeur, animaux non acceptés. Long séjour : nous contacter.</p></div></section><section id="alentours" class=""><div class="wrap"><p class="kicker">Alentours</p><h2>Entre mer <em>et montagne.</em></h2><div class="timeline"><div><b>Fayence</b><p>Le 1er centre de vol à voile d’Europe, le golf de Terres Blanches, les salons des antiquaires.</p></div><div><b>Saint-Cassien</b><p>Le lac et ses plages, activités nautiques.</p></div><div><b>Verdon</b><p>Les gorges, Moustiers-Sainte-Marie, Sainte-Croix.</p></div><div><b>La côte</b><p>Saint-Tropez, Cannes, Antibes, Nice, Grasse.</p></div></div></div></section><section id="venir"><div class="wrap visit"><div class="info"><p class="kicker">Contact</p><h2>Réserver <em>au Mas</em></h2><dl><dt>Adresse</dt><dd>Au pied du village<br>83440 Fayence</dd><dt>Téléphone</dt><dd><a href="tel:+33494472314">04 94 47 23 14</a><br><a href="tel:+33611554148">06 11 55 41 48</a></dd><dt>E-mail</dt><dd><a href="mailto:contact@mas-des-luques.fr">contact@mas-des-luques.fr</a></dd></dl><a class="btn" href="tel:+33494472314">Réserver</a></div>
+<div class="map"><iframe title="Plan d'accès" loading="lazy" src="https://maps.google.com/maps?q=Le%20Mas%20des%20Luques%2C%2083440%20Fayence&amp;z=15&amp;output=embed"></iframe></div></div></section></main>
+<footer><div class="wrap"><span>© Le Mas des Luques · Le Mas des Luques, 83440 Fayence</span><span>Maquette réalisée par <a href="https://rom1design.store">Rom1design</a></span></div></footer>
+<a class="btn float" href="tel:+33494472314">Réserver</a>
+</body></html>
