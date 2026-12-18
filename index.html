@@ -438,10 +438,11 @@
 
 
   <dialog class="devis" id="devis" aria-labelledby="devis-title">
-    <form class="devis__form" name="devis" method="POST" action="/merci.html" data-netlify="true" netlify-honeypot="site-web" data-devis-form>
-      <input type="hidden" name="form-name" value="devis">
+    <form class="devis__form" name="devis" method="POST" action="https://formspree.io/f/xyejdjdr" data-devis-form>
+      <input type="hidden" name="_subject" value="Nouvelle demande de devis · rom1design.store">
+      <input type="hidden" name="_next" value="https://rom1design.store/merci.html">
       <input type="hidden" name="projet" data-types-field>
-      <p class="devis__hp"><label>Ne pas remplir <input name="site-web" tabindex="-1" autocomplete="off"></label></p>
+      <p class="devis__hp"><label>Ne pas remplir <input name="_gotcha" tabindex="-1" autocomplete="off"></label></p>
 
       <header class="devis__head">
         <h2 id="devis-title">Demander un devis</h2>
@@ -520,7 +521,7 @@ Merci !</textarea>
 
   <script src="js/data.js?v=4"></script>
   <script src="js/main.js?v=6" defer></script>
-  <script src="js/devis.js?v=1" defer></script>
+  <script src="js/devis.js?v=2" defer></script>
   <script type="module" src="js/hero3d.js?v=4"></script>
 </body>
 </html>
